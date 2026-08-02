@@ -1,0 +1,21 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Version Control
+.git/
+.gitignore
+
+# Dynamic Storage
+uploads/
+parsed_output/
+
+# Environment Secrets
+.env

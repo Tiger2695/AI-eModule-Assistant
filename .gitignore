@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+uploads/
+parsed_output/
+
+.streamlit/
+
+.vscode/
+
+.idea/
